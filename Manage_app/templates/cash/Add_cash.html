@@ -1,0 +1,19 @@
+{% extends 'master/base.html' %} 
+{% block body %}
+
+<h2>  Add cash </h2>
+
+<form action=""  method="POST"> 
+  {% csrf_token %} 
+
+  {{cash_form}}  
+  
+  <input type="submit" value="Submit">
+</form>  
+<a href="{% url "cash_list" %}"> Show cash list..  </a>
+
+</body>
+</html>
+
+
+{% endblock body %}

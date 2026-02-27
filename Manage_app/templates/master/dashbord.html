@@ -1,0 +1,32 @@
+{% extends 'master/base.html' %} 
+
+{% block body %}
+
+<!DOCTYPE html>
+<html>
+<title>W3.CSS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<body>
+
+<div class="w3-container">
+  <h2>Dashbord </h2>
+
+  <div class="w3-panel w3-card"><p>  {{total_cash}} Cash  </p></div>
+  <div class="w3-panel w3-card-2"><p> {{total_expense}} Expense  </p></div>
+  <div class="w3-panel w3-card-4"><p> {{total_balanece}} Balace </p></div>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+{% endblock body %}
+
+
+
+
+

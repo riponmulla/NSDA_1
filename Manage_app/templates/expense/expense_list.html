@@ -1,0 +1,25 @@
+{% extends "master/base.html" %}
+{% block body %}
+<table>
+    <tr>
+        <th>user </th>
+        <th>datetime </th>
+        <th>amount </th>
+        <th>description </th>
+    </tr>
+{% for i in  expense_data  %}
+
+<tr>
+    <td>  {{i.user}} </td>
+    <td>  {{i.datetime}} </td>
+    <td>  {{i.amount}} </td>
+    <td>  {{i.description}} </td> 
+</tr>
+
+{% endfor %}
+
+</table>
+
+<a href="{% url "Add_expense" %}"> Add Expense...  </a>
+
+{% endblock body %}

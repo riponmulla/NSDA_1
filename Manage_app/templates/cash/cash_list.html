@@ -1,0 +1,31 @@
+{% extends "master/base.html" %}
+{% block body %} 
+<table>
+    <tr> 
+        <th> user  </th>
+        <th> income_source  </th>
+        <th> datetime  </th>
+        <th> amount  </th>
+        <th> description  </th>
+        <th>  Action  </th>
+    </tr>
+
+    {% for i in  cash_data %} 
+    
+    <tr> 
+        <td>  {{i.user}} </td>
+        <td>  {{i.income_source}} </td>
+        <td>  {{i.datetime}} </td>
+        <td>  {{i.amount}} </td>
+        <td>  {{i.description}} </td>
+        <td>
+            <a href="{% url "update_add_cash" i.id %}">  Edit </a>
+            <a href="{% url "delete_add_cash" i.id %}"> Delete   </a>
+        </td>
+    </tr>
+    
+    {% endfor %}
+</table>
+<a href="{% url 'Add_cash' %}">  Add Cash... </a>
+
+{% endblock body %} 
